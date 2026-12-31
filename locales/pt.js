@@ -91,6 +91,7 @@ const pt = {
       { title: "Repositórios GitHub", href: "https://github.com/gabrielluizsf?tab=repositories" },
       { title: "Atendi9 Open Source", href: "https://github.com/orgs/atendi9/repositories" },
       { title: "C test Library", href: "https://github.com/gabrielluizsf/assertx" },
+      { title: "Ced Code Editor", href: "https://ced-code-editor.vercel.app/" },
     ],
   },
   aboutLinks: [
